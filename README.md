@@ -21,3 +21,13 @@ Additional folders for locations, artifacts, relationships, timeline, story arcs
 
 ## Canon status
 The title and high-level creative direction are selected. Many names, detailed systems, locations, chronology, and plot events remain undecided. See `MASTER/CURRENT_STATE.md`.
+
+
+## Copy verification
+
+This section was added as a live write-permission verification on 10 December 2026.
+
+- Repository: [Raghavhaehuma/Thebrokendantianclonee](https://github.com/Raghavhaehuma/Thebrokendantianclonee)
+- Verification: README successfully updated through the connected GitHub integration.
+- Project copy: 56 files were copied and independently checked against the source repository; no missing, extra, or content-mismatched files were found.
+- Note: File contents and paths were copied; original Git commit history was not transferred.
