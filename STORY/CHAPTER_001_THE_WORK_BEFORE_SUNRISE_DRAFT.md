@@ -4,176 +4,193 @@
 **Status:** Revised draft for author review; not canon until approved.
 **Chapter ID:** CH001
 **Working names:** Shen Kai, Qin Lan, Zhou Bo, Han Yu, Wei Lin.
-**Continuity note:** The cause of Shen Kai's condition, his parents' deaths, and every character's knowledge of those mysteries remain unrevealed.
+**Working setting:** Hearthreed, a provisional riverside village cluster in Avarra's Inner Basin.
+**Continuity note:** Names and local geography remain provisional. The cause of Shen Kai's condition, his parents' deaths, family culpability and every character's knowledge of those mysteries remain unrevealed.
+
+---
 
 The river woke before the village.
 
-A low sound travelled over the dark water and slipped between the houses: the steady pull of the current against the bank, the soft knock of a moored boat, the creak of rope tightening around a post.
+Its current moved through the dark with a low, steady sound. A moored boat knocked softly against its post. Rope creaked. Somewhere upstream, a mill wheel turned with the patient rhythm of wood meeting water.
 
 Shen Kai was already awake.
 
-The room remained cool. A narrow strip of grey light rested beneath the door, and the household beyond it had not yet begun to stir. He sat on the edge of his bed and listened. The old ache below his ribs was quiet today.
+He sat on the edge of his bed, listening to the household breathe around him. The room was cool, and a narrow strip of grey light showed beneath the door. The ache below his ribs was quiet this morning.
 
 Quiet did not mean gone.
 
-He reached for the folded cloth beside his bedding and tied it around his wrist. Then he stood, slowly enough to avoid the brief dizziness that sometimes followed a hurried movement.
+He pressed his palm briefly against his side, then lowered it. There was no use testing the pain before he had even stood. He tied a folded cloth around his wrist and rose carefully, giving the brief dizziness time to pass.
 
-There had been a time when mornings began with a different kind of effort. Back then, the first breath of the day had been something he could guide, measure and build upon. People had watched him practice. Some had praised him. Others had predicted what he would become.
+Once, mornings had begun differently.
 
-Now the day's first task was a water bucket.
+He remembered the discipline of those early hours: the measured breath, the careful repetition, the feeling that each day could build upon the last. People had watched him practice. Some had praised him. Others had spoken as if his future were already decided.
+
+Now the first task of the day was a water bucket.
 
 Kai lifted it and stepped outside.
 
-Qinghe Village was still mostly shadow. The higher houses stood above the river mist, their rooflines uneven against the paling sky. Down toward the landing, a lantern swung beside a boat. Somewhere upstream, a mill wheel turned with a dull wooden rhythm.
+Hearthreed lay under the last cover of night. The older houses stood on slightly higher ground, their rooflines uneven above the river mist. Reed fences divided the yards. A lantern swayed beside the landing, and the mill wheel's dull rhythm drifted over the water.
 
-He crossed the shared yard and set the bucket beneath the public tap. Water came slowly. He watched it gather, then tested the handle before lifting. The bucket was not full, but he had learned not to confuse determination with good judgment.
+Kai crossed the shared yard and set the bucket beneath the public tap. The water came slowly. He waited until it had reached a little over half, then tested the handle before lifting it.
 
-A voice came from the doorway.
+The bucket was not full.
 
-"You're early," Qin Lan said.
+He had learned not to confuse determination with good judgment.
 
-"So is the river," Shen Kai replied.
+"You're early."
 
-Qin Lan gave him a doubtful look. "That isn't an answer."
+Qin Lan stood in the doorway, one hand resting against the frame.
 
-"It is the one I have," Kai said.
+"So is the river," Kai said.
 
-Qin Lan stood in the doorway, one hand resting against the frame. Her expression held more concern than amusement. She placed a small bundle on the low wall beside him: a heel of bread wrapped in cloth.
+"That isn't an answer."
 
-"Eat before you go to the lower path," Qin Lan said.
+"It's the one I have."
 
-"I was going to," Kai replied.
+Her doubtful look almost became a smile. She placed a small bundle on the low wall beside him. Bread, wrapped in a clean piece of cloth.
+
+"Eat before you go down to the landing."
+
+"I was going to."
 
 "You were going to forget."
 
-Kai accepted the bread. Qin Lan did not ask whether the ache had returned. They both knew he would say it was manageable unless it became impossible to hide.
+Kai picked up the bundle. Qin Lan's concern was familiar enough that he could usually answer it with a joke. This morning, he only nodded.
 
-"Bring the empty basket back from the landing," Qin Lan said. "And don't carry anything heavy for the repair crew."
+"Bring the empty basket back from the landing," she continued. "And don't carry anything heavy for the repair crew."
 
-"I know," Kai replied.
+"I know."
 
-"Knowing and doing are different things," Qin Lan said.
+"Knowing and doing are different things."
 
-He almost answered sharply. The words reached his mouth, then stopped. Qin Lan had already turned back inside.
+He nearly told her that he was not a child. The words reached his mouth, then stopped. Qin Lan had already turned back inside.
 
-Kai ate as he walked.
+Kai tucked the bread away and started down the path.
 
-The path descended between damp grass and reed fences. At the lower bend, the river showed itself in pieces: a pale reflection, a dark band of moving water, a line of foam caught against a post. The landing steps were slick. He put one hand against the rail and tested each step before trusting it.
+The lower track ran between damp grass and reed fences. Mist gathered in the hollows. At the final bend, the river appeared in fragments: a pale strip of reflected sky, dark moving water, and a line of foam caught against a wooden post.
+
+The landing steps were slick. Kai kept one hand on the rail and tested each step before putting his weight on it.
 
 Zhou Bo was securing a narrow ferry boat. He glanced at Kai, then at the bucket.
 
-"Water run?" Zhou Bo asked.
+"Water run?"
 
-"And a basket," Kai replied.
+"And a basket."
 
-"Then take the basket. Leave the rope," Zhou Bo said.
+"Then take the basket. Leave the rope."
 
-"I can manage a rope," Kai replied.
+"I can manage a rope."
 
-"I'm sure you can. I need it dry and unbroken," Zhou Bo said.
+"I'm sure you can. I need this one dry and unbroken."
 
-The answer was not unkind, which made it harder to argue with. Kai took the empty basket.
+Zhou Bo said it without mockery. That made arguing pointless. Kai took the empty basket.
 
-Near the landing, a fresh line of silt marked the bank above yesterday's water stain. Kai crouched, comparing the two. The difference was small, but the river had climbed during the night.
+A fresh line of silt marked the bank above yesterday's water stain. Kai crouched beside it. The difference was not large, but it was clear.
 
-"More rain upstream?" Kai asked.
+"The river climbed in the night," he said.
 
-"Maybe," Zhou Bo said. "Or the gate release. We won't know until the mill sends word."
+Zhou Bo glanced over. "A little."
 
-"The old marker says the level should still be falling," Kai said.
+"More rain upstream?"
 
-"The old marker says what it said when someone painted it. Water doesn't read signs," Zhou Bo replied.
+"Maybe. Or a gate release. We won't know until the mill sends word."
 
-Kai looked again. The stain was clear enough. The reason was not.
+Kai looked toward the painted marker near the landing. "The old marker says the level should still be falling."
 
-A second boat arrived with two sacks of grain and a bundle of tools. Zhou Bo moved to help unload. Kai carried the empty basket toward the repair shed, keeping his steps measured. The basket was light.
+"The old marker says what it said when someone painted it." Zhou Bo pulled the rope tight. "Water doesn't read signs."
+
+Kai studied the two marks again. The change was visible. The cause was not.
+
+A second boat arrived carrying two sacks of grain and a bundle of tools. Zhou Bo moved to help unload. Kai carried the empty basket toward the repair shed, keeping his steps measured.
+
+The basket was light.
 
 He disliked that he had noticed.
 
-At the shed, Han Yu was sorting wooden pegs beside a stack of rope. A short length of timber lay across two supports. One end had darkened where water had reached it.
+At the shed, Han Yu was sorting wooden pegs beside a stack of rope. A length of timber rested across two supports. Its surface had darkened where water had soaked into the grain.
 
 "Is that from the lower gate?" Kai asked.
 
 "Old footbridge," Han Yu replied. "The lower gate timber is worse."
 
-"Can it be replaced?" Kai asked.
+"Can this one be replaced?"
 
-"If the right timber arrives. If the cart gets through. If the person paying for it agrees that it needs replacing," Han Yu said.
+"If the right timber arrives. If the cart gets through. If the person paying for it agrees that it needs replacing."
 
-Han Yu tapped the darkened patch with a knuckle. The sound was soft and hollow.
+Han Yu tapped the dark patch with his knuckle. The sound was soft and hollow.
 
-Kai leaned closer. A thin crack ran along the grain.
+Kai leaned closer. A thin crack followed the grain, almost hidden beneath the discolouration.
 
-"Could that split further?" Kai asked.
+"Could it split further?"
 
-"It already has. You can see the line if you stop looking at the colour," Han Yu replied.
+"It already has. Look at the line, not the colour."
 
-Kai looked again. The crack was obvious now.
+Kai looked again. The crack seemed obvious now.
 
-Han Yu handed him a small bundle of pegs.
+Han Yu handed him a small bundle of pegs. "Put these on the upper shelf. Keep them away from the damp."
 
-"Put these on the upper shelf. Keep them away from the damp," Han Yu said.
+Kai carried them across the shed. The shelf was high enough that he had to stretch. His balance shifted for a moment; he caught himself against the post and waited until the room settled.
 
-Kai did so. The shelf was high enough that he had to stretch, and for an instant his balance shifted. He steadied himself against the post.
+Han Yu noticed. He said nothing.
 
-Han Yu noticed but said nothing. That was a kind of courtesy.
+Kai was grateful for that small courtesy.
 
-When Kai returned to the landing, Zhou Bo was speaking with a young messenger carrying a rolled notice. The paper was damp at one corner. A dark seal marked its edge.
+When he returned to the landing, Zhou Bo was speaking with a young messenger. The man held a rolled notice, damp at one corner. A dark seal marked the paper.
 
 "Inspection roster," the messenger said. "The embankment and channel gates. Public reading at the Shared Green after breakfast."
 
 "Today?" Zhou Bo asked.
 
-"Today. The water office wants the lower markers checked before the next rise," the messenger replied.
+"Today. The water office wants the lower markers checked before the next rise."
 
 Zhou Bo looked toward the river. "Then they should have come yesterday."
 
-"They came yesterday," the messenger said. "The record says the level was stable."
+"They did come yesterday," the messenger replied. "The record says the level was stable."
 
-The words settled between them.
+For a moment, no one spoke.
 
-Kai glanced back at the silt line. "But it rose overnight," he said.
+Kai glanced back at the fresh silt line. "But it rose overnight."
 
-The messenger unrolled the notice enough to check the seal. "Then the inspection will tell us whether the marker is wrong, the record is old, or the river has changed."
+The messenger unrolled the notice just enough to check its seal. "Then the inspection will tell us whether the marker is wrong, the record is old, or the river has changed."
 
 "Or the gate was opened," Zhou Bo said.
 
-"Or that," the messenger replied. "I carry notices. I don't decide what they mean."
+"Or that. I carry notices. I don't decide what they mean."
 
 Kai stepped closer. "Who brought the measurements yesterday?"
 
-"The field team," the messenger replied. "Their report was copied at the water office."
+"The field team. Their report was copied at the water office."
 
-"Can we see it?" Kai asked.
+"Can we see it?"
 
-"Ask at the public reading. I only have the roster," the messenger said.
+"Ask at the public reading. I only have the roster."
 
-He rolled the notice closed.
+The messenger rolled the notice closed. As he shifted it beneath his arm, Kai noticed a name mark on his satchel.
 
-"Wei Lin," he added, noticing Kai's glance at the small name mark on the messenger's satchel. "If you need to ask about the roster, find me after the reading."
+"Wei Lin," the man said, following Kai's glance. "If you need to ask about the roster, find me after the reading."
 
 Kai nodded.
 
-A familiar impulse stirred: the need to know, to compare, to find the missing part before someone else named it for him.
+A familiar impulse stirred in him: the need to know, to compare, to find the missing part before someone else named it for him.
 
-He had learned that the impulse could be useful. He had also learned that it could lead him into mistakes.
+The impulse had helped him notice things others overlooked. It had also led him into mistakes. Seeing a pattern was not the same as understanding it.
 
 "Will they need people?" Kai asked.
 
 Zhou Bo looked at him. "They'll need more hands than they have."
 
-"I can help with the records," Kai said.
+"I can help with the records."
 
-"You can ask at the meeting," Zhou Bo replied.
+"You can ask at the meeting."
 
 Wei Lin tucked the notice beneath his arm. "Bring your own questions. The office will bring its measurements."
 
-Kai read the heading upside down from where he stood. The letters blurred slightly in the low light, but he could make out the date and the words *lower embankment*.
+Kai read the heading upside down from where he stood. The letters blurred slightly in the weak light, but he could make out the date and the words *lower embankment*.
 
-He set the empty basket beside the repair shed and looked once more at the two water marks. One was written in paint. The other had been left by the current.
+He set the empty basket beside the repair shed and looked once more at the two water marks. One had been painted by a person. The other had been left by the current.
 
 For now, he knew only that they did not agree.
 
-He picked up the bucket and started back toward the village.
+Kai picked up the bucket and started back toward the village. The water shifted inside it with every step.
 
 The day had found him a task.
